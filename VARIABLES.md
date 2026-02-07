@@ -134,6 +134,9 @@ to instanciate a structure we do this ;
        z: "hello",
  }
 
+How to access the variables of a structure ?
+we use dot.    
+example : v.x 
  **enums**
 
 It is a way of defining a type with only one of a possible set of values.
@@ -150,20 +153,24 @@ let home = IpAddr :: v4(String :: from("10.10.10.1")) ;
 
 example :
 here they will implicitely have the value 0,1 and 2 
-enum number{
-       zero, //0
-       one,  //1
-       two, //2 
+enum Number{
+       Zero, //0
+       One,  //1
+       Two, //2 
 }
 
 here they will implicitely have the value 4,5,6
-enum number{
-       zero=4, //0
-       one,  //1
-       two, //2 
+enum Number{
+       Zero=4, //0
+       One,  //1
+       Two, //2 
 }
 
 then to call the enum we make ; let x =number :: zero as u8 ;
+**example in use**
+println!("{}",Number::One as i32 );
+println!("{}",Number::Two as i32);
+println!("{}",Number::Three as i32);
 
 **Option enum**
 Option enum as defined by the standard library.
